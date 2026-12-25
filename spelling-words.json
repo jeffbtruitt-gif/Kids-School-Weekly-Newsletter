@@ -1,7 +1,7 @@
 {
-  "weekOf": "2026-12-21",
-  "label": "Week of Dec 21 – 22, 2026",
-  "updated": "2026-12-21",
+  "weekOf": "2027-01-04",
+  "label": "Week of Jan 4 – 8, 2027",
+  "updated": "2026-12-25",
   "source": "The Weekly Update newsletter",
   "lists": [
     {
@@ -9,12 +9,7 @@
       "grade": 1,
       "lang": "es-MX",
       "title": "Palabras de uso frecuente",
-      "words": [
-        "pero",
-        "cuando",
-        "todos",
-        "cosas"
-      ]
+      "words": ["sus", "ver", "gusta", "al", "de", "ella", "un", "soy"]
     }
   ]
 }
